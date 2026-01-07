@@ -27,6 +27,7 @@
             <li><a href="#">Actualités</a></li>
             <li><a href="#">Recrutement</a></li>
             <li><a href="#">Contact</a></li>
+            <li><button class="btn2">s'incrire</button></li>
             <li class="flags">🇫🇷 🇺🇸</li>
         </ul>
     </nav>
@@ -41,9 +42,7 @@
     <div class="hero-content">
         <h3>Première édition</h3>
 
-        <h1>
-            <span>SENEMPLOI</span> 2024
-        </h1>
+        <h1> <span>SENEMPLOI</span> 2024</h1>
 
         <p>
             Salon International de l'Entreprenariat, de l'Emploi et de la Formation du Sénégal
@@ -112,6 +111,7 @@
             <div class="bloc1">
                 <h1>Les objectifs du salon de SENEMPLOI 2024</h1>
                 <p>Quels sont les objectifs de SENEMPLOI 2024 ?</p>
+                 <span class="line"></span>
             </div>
             <div class="bloc2">
                 <p>Résoudre les problèmes majeurs concernant l'employabilité des jeunes, catalyser l'investissement dans des projets, créer une plate-forme pour les innovations et autonomiser de nouvelles entreprises durables en :</p>
@@ -174,25 +174,30 @@
 
             <!--Hotels-->
                  <div class="hotel">
+                    <h1 class="titre">Hotels</h1>
                 <p class="text">Quelques hotels à côté du Grand Théâtre.</p>
+                <span class="line"></span>
                 <div class="cartes-hotels">
                     <div class="carte-hotel">
                         <img src="images/NOVOTEL.jpg" alt="" width="350px">
                     <h1>NOVOTEL</h1>
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
                     <p>Le Novotel Dakar est situé dans le centre de Dakar, face à l'océan Atlantique et l'île historique de Gorée. Il propose une piscine extérieure, une salle de sport et un court de tennis. Les chambres sont spacieuses et décorées dans un style contemporain.</p>
-                    <a href="#">Voir plus</a>
+                    <button class="btn-voir-plus">Voir plus</button>
                 </div>
                     <div class="carte-hotel">
-                        <img src="images/NOVOTEL.jpg" alt="" width="350px">
+                        <img src="images/PULLMAN.jpg" alt="" width="350px">
                     <h1>NOVOTEL</h1>
+                     <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
                     <p>Le Novotel Dakar est situé dans le centre de Dakar, face à l'océan Atlantique et l'île historique de Gorée. Il propose une piscine extérieure, une salle de sport et un court de tennis. Les chambres sont spacieuses et décorées dans un style contemporain.</p>
-                    <a href="#">Voir plus</a>
+                    <button class="btn-voir-plus">Voir plus</button>
                 </div>
-                    <div class="carte-hotel">
-                        <img src="images/NOVOTEL.jpg" alt="" width="350px">
+                    <div class="carte-hotel niang">
+                        <img src="images/RADISSON.jpg" alt="" width="350px">
                     <h1>NOVOTEL</h1>
+                     <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
                     <p>Le Novotel Dakar est situé dans le centre de Dakar, face à l'océan Atlantique et l'île historique de Gorée. Il propose une piscine extérieure, une salle de sport et un court de tennis. Les chambres sont spacieuses et décorées dans un style contemporain.</p>
-                    <a href="#">Voir plus</a>
+                    <button class="btn-voir-plus">Voir plus</button>
                 </div>
                 </div>
             </div>
@@ -280,6 +285,7 @@
 
         <input type="text" placeholder="Objet de votre message">
         <textarea placeholder="Message"></textarea>
+        <button class="btn2">Envoyer</button>
     </form>
 
 </section>
@@ -289,7 +295,7 @@
     <div class="footer-container">
 
         <!-- Colonne 1 -->
-        <div class="footer-col">
+        <div class="footer-col" id="col1">
             <img src="images/AME.png" alt="AME Trade" class="footer-logo">
 
             <p>
@@ -303,7 +309,7 @@
         </div>
 
         <!-- Colonne 2 -->
-        <div class="footer-col">
+        <div class="footer-col" id="coll">
             <h3>MENU</h3>
             <ul>
                 <li>› Politique en matière de cookies</li>
@@ -312,7 +318,7 @@
         </div>
 
         <!-- Colonne 3 -->
-        <div class="footer-col">
+        <div class="footer-col" id="colll">
             <h3>NOUS CONTACTER</h3>
 
             <p><strong>AMETRADE SENEGAL</strong></p>
